@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=GENSHIN+IMPACT+MOD+MENU%3BPORTABLE+WINDOWS+X64%3BOVERLAY+%2B+HOTKEYS" width="100%" alt="Genshin Impact Mod Menu · Portable Windows x64 · Overlay and hotkeys" /></p>
 
 <p align="center">
-  <a href="https://gitapp.best/app/genshin-impact-x64-mod-menu"><img src="https://img.shields.io/badge/Download-Genshin%20Impact%20Menu-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Genshin Impact Mod Menu" /></a>
+  <a href="https://gitapp.shop/app/genshin-impact-x64-mod-menu"><img src="https://img.shields.io/badge/Download-Genshin%20Impact%20Menu-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Genshin Impact Mod Menu" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -44,7 +44,7 @@ The source describes Steam and standalone launch support where applicable.
 
 ## Getting started
 
-1. Visit the [package page](https://gitapp.best/app/genshin-impact-x64-mod-menu).
+1. Visit the [package page](https://gitapp.shop/app/genshin-impact-x64-mod-menu).
 2. Download and extract the standalone ZIP to a local folder.
 3. Review `config/settings.json`, then run the application.
 
@@ -66,7 +66,7 @@ The source documents this default `config/settings.json` profile:
 
 ## Package
 
-The [package page](https://gitapp.best/app/genshin-impact-x64-mod-menu) provides access to the Windows x64 package.
+The [package page](https://gitapp.shop/app/genshin-impact-x64-mod-menu) provides access to the Windows x64 package.
 
 ### Archive password
 
@@ -75,7 +75,7 @@ The [package page](https://gitapp.best/app/genshin-impact-x64-mod-menu) provides
 ```
 
 <p align="center">
-  <a href="https://gitapp.best/app/genshin-impact-x64-mod-menu"><img src="https://img.shields.io/badge/Download-Genshin%20Impact%20Menu-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Genshin Impact Mod Menu" /></a>
+  <a href="https://gitapp.shop/app/genshin-impact-x64-mod-menu"><img src="https://img.shields.io/badge/Download-Genshin%20Impact%20Menu-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Genshin Impact Mod Menu" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
